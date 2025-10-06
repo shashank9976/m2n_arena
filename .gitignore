@@ -1,0 +1,64 @@
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+build/
+dist/
+**/build/
+**/dist/
+coverage/
+
+# Environment files
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Caches and temp
+.cache/
+.tmp/
+**/.parcel-cache/
+**/.vite/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors/IDEs
+.vscode/
+.idea/
+*.swp
+
+# Hardhat/solidity artifacts
+artifacts/
+cache/
+contracts/artifacts/
+contracts/cache/
+**/artifacts/
+**/cache/
+
+typechain/
+typechain-types/
+
+# Frontend specific
+frontend/.next/
+frontend/build/
+frontend/dist/
+frontend/coverage/
+frontend/.eslintcache
+
+# Server specific
+server/build/
+server/dist/
+server/coverage/
+server/uploads/

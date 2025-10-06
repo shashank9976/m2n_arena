@@ -1,0 +1,21 @@
+{
+  "name": "nft-media-platform",
+  "version": "1.0.0",
+  "description": "NFT-based photo and video sharing platform with SideShift integration",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "start": "cd server && npm start",
+    "test": "cd server && npm test",
+    "deploy:contracts": "cd contracts && npm run deploy"
+  },
+  "keywords": ["nft", "blockchain", "media", "sharing", "sideshift", "crypto"],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
